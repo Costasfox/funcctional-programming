@@ -1,0 +1,2 @@
+Hello Kostas
+Learning Haskell
